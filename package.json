@@ -1,0 +1,28 @@
+{
+  "name": "tools-gix-notes",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "build:cloudflare": "bunx opennextjs-cloudflare build",
+    "build:cloudflare:override": "opennextjs-cloudflare build --dangerouslyUseUnsupportedNextVersion",
+    "deploy:cloudflare": "bash deploy.sh",
+    "verify:isolation": "python3 scripts/verify-route-isolation.py",
+    "test:isolation": "python3 scripts/verify-route-isolation.py"
+  },
+  "dependencies": {
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@opennextjs/cloudflare": "^0.5.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.7.0",
+    "wrangler": "^3.90.0"
+  }
+}

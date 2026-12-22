@@ -1,0 +1,16 @@
+User-agent: *
+# AdSense Enabled Public Routes
+Allow: /
+Allow: /guides/
+Allow: /tools/
+
+# B2B & Compliance Isolation
+Disallow: /sprints/
+
+# Protected Origins & Internal Routes (Zero-Ad Boundary)
+Disallow: /api/
+Disallow: /console/
+Disallow: /lti/
+Disallow: /mcp/
+
+Sitemap: https://tools.gix-notes.example/sitemap.xml
