@@ -1,4 +1,4 @@
-# AdSense Architecture Blueprint & Engineering Tools Hub (`tools.gix-notes.example`)
+# AdSense Architecture Blueprint & Engineering Tools Hub (`tools.gix-notes.aiko`)
 
 ## Overview
 This repository implements the AdSense Property Architecture & Route Isolation Matrix specified in the **AdSense Architecture Blueprint for Technical Publishing**.
